@@ -2,7 +2,7 @@ ECO-THROTTLE: Monitor Throttle dan Proteksi Over Current
 
 Proyek simulasi unit informasi pengemudi untuk kendaraan listrik hemat energi menggunakan ESP32 DevKit, Potensiometer (throttle), OLED SSD1306 128x64 (I2C), dan Buzzer di simulator Wokwi.
 
-Tautan Proyek Wokwi: [Tempel tautan proyek Wokwi Anda di sini]
+Tautan Proyek Wokwi: https://wokwi.com/projects/483730966586898433
 Video Demo: [Tempel tautan video demo maksimal 2 menit di sini]
 
 1. Daftar Komponen & Pemetaan Pin
