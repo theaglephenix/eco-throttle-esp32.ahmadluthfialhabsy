@@ -76,7 +76,8 @@ Proyek simulasi unit informasi pengemudi untuk kendaraan listrik hemat energi me
 ## 5. Tangkapan Layar Rangkaian & OLED
 
 > *Lampirkan tangkapan layar Anda dari simulasi Wokwi di folder `docs/` atau langsung unggah ke GitHub:*
-> - **Rangkaian Keseluruhan & Kondisi Normal:** `![Kondisi Normal](docs/screenshot-normal.png)`
+> - **Rangkaian Keseluruhan & Kondisi Normal:** `![Kondisi Normal]<img width="725" height="838" alt="{321A26E6-2996-436D-BB33-E1473C29DF58}" src="https://github.com/user-attachments/assets/214f51dc-92d4-479d-8cdf-7b60eb0518cf" />
+`
 > - **Kondisi Over Current (OLED & Buzzer Aktif):** `![Kondisi Over Current](docs/screenshot-overcurrent.png)`
 > - **Screenshot Prompting AI:** `![Prompting AI](docs/screenshot-prompting.png)`
 
