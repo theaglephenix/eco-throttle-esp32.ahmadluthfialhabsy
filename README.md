@@ -3,7 +3,7 @@
 Proyek simulasi unit informasi pengemudi untuk kendaraan listrik hemat energi menggunakan **ESP32 DevKit**, **Potensiometer** (throttle), **OLED SSD1306 128x64 (I2C)**, dan **Buzzer** di simulator **Wokwi**.
 
 > **Tautan Proyek Wokwi:** https://wokwi.com/projects/483730966586898433  
-> **Video Demo:** `[Tempel tautan video demo maksimal 2 menit di sini]`
+> **Video Demo:** https://drive.google.com/file/d/1NpD0YWc9IUnrWPx3ouaDYib47YJMyBj7/view?usp=sharing
 
 ---
 
