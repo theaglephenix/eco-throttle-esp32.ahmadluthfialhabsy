@@ -64,22 +64,23 @@ Proyek simulasi unit informasi pengemudi untuk kendaraan listrik hemat energi me
 
 | No | Skenario | Hasil yang Diharapkan | Status |
 | :-: | :--- | :--- | :-: |
-| 1 | Throttle diputar ke `0%` | OLED menampilkan `0%`, arus `0.0 A`, buzzer diam | [ ] |
-| 2 | Throttle dinaikkan perlahan sampai `50%` | Persentase & arus (`~15.0 A`) naik halus, tanpa alarm | [ ] |
-| 3 | Throttle dinaikkan sampai sekitar `90%` | Banner `! OVER CURRENT !` berkedip & buzzer berbunyi putus-putus | [ ] |
-| 4 | Throttle diturunkan sedikit hingga arus `~23 A` | Alarm masih aktif (belum di bawah `22 A`) | [ ] |
-| 5 | Throttle diturunkan hingga arus di bawah `22 A` | Alarm mati dan buzzer diam | [ ] |
-| 6 | Throttle diputar cepat `0%` -> `100%` | Arus naik bertahap menuju `30.0 A`, tidak langsung loncat | [ ] |
+| 1 | Throttle diputar ke `0%` | OLED menampilkan `0%`, arus `0.0 A`, buzzer diam | [ done ] |
+| 2 | Throttle dinaikkan perlahan sampai `50%` | Persentase & arus (`~15.0 A`) naik halus, tanpa alarm | [done] |
+| 3 | Throttle dinaikkan sampai sekitar `90%` | Banner `! OVER CURRENT !` berkedip & buzzer berbunyi putus-putus | [done] |
+| 4 | Throttle diturunkan sedikit hingga arus `~23 A` | Alarm masih aktif (belum di bawah `22 A`) | [done] |
+| 5 | Throttle diturunkan hingga arus di bawah `22 A` | Alarm mati dan buzzer diam | [done] |
+| 6 | Throttle diputar cepat `0%` -> `100%` | Arus naik bertahap menuju `30.0 A`, tidak langsung loncat | [done] |
 
 ---
 
 ## 5. Tangkapan Layar Rangkaian & OLED
 
 > *Lampirkan tangkapan layar Anda dari simulasi Wokwi di folder `docs/` atau langsung unggah ke GitHub:*
-> - **Rangkaian Keseluruhan & Kondisi Normal:** `![Kondisi Normal]<img width="725" height="838" alt="{321A26E6-2996-436D-BB33-E1473C29DF58}" src="https://github.com/user-attachments/assets/214f51dc-92d4-479d-8cdf-7b60eb0518cf" />
-`
-> - **Kondisi Over Current (OLED & Buzzer Aktif):** `![Kondisi Over Current](docs/screenshot-overcurrent.png)`
-> - **Screenshot Prompting AI:** `![Prompting AI](docs/screenshot-prompting.png)`
+> - **Rangkaian Keseluruhan & Kondisi Normal:** <img width="725" height="838" alt="{321A26E6-2996-436D-BB33-E1473C29DF58}" src="https://github.com/user-attachments/assets/40895dfb-b99b-4228-8ac8-2b541f021002" />`
+> - **Kondisi Over Current (OLED & Buzzer Aktif):** <img width="872" height="827" alt="{AEB8FE42-5119-4ED6-BE4D-917210BF1F36}" src="https://github.com/user-attachments/assets/db101001-4978-40e2-9ce7-16497b320f33" />`
+> - **Screenshot Prompting AI:** <img width="580" height="784" alt="{68B21945-C1BD-4782-8CF3-17409FDD0204}" src="https://github.com/user-attachments/assets/02c2b2da-cfff-4314-a781-f590bad81c68" />` <img width="582" height="569" alt="{D5E77233-5E47-4707-955A-6FB23CBE58F0}" src="https://github.com/user-attachments/assets/d33df025-2249-42d3-a665-afc74be74033" /> <img width="566" height="598" alt="{E9E11204-CC9D-4641-8C3A-2FDC56E5EB02}" src="https://github.com/user-attachments/assets/30b24ab0-2bf5-4bb3-b250-741dfdffe2f0" />
+
+ 
 
 ---
 
